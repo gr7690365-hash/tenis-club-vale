@@ -1,0 +1,1 @@
+O banco foi configurado separadamente no projeto Supabase pelo SQL Editor. Este pacote não inclui chaves secretas. Use apenas a chave pública anon/publishable no frontend. Revise e teste as políticas RLS antes de disponibilizar o app.

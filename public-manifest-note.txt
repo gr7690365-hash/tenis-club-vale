@@ -1,0 +1,1 @@
+Para transformar em PWA instalável, a configuração de manifest e service worker será adicionada na etapa de publicação.
